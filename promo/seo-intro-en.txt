@@ -1,0 +1,38 @@
+Golden Harvest - Free Online Egg Catching Game
+==============================================
+
+META
+Title: Golden Harvest - Free Online Catching Game
+Keywords: catch the egg, golden harvest, catching game, free online game, browser game, html5 game, arcade, farm game, pipygames
+Description: Catch falling golden eggs in 15 seconds! Grab honey jars for +5 and rare golden pumpkins for +10. A cozy farm-themed catching arcade game, free to play in your browser.
+
+SHORT INTRO (≤160 chars)
+Golden eggs rain over the farm - slide the farmer and catch them in your basket! Honey jars +5, rare golden pumpkins +10. 15 seconds, how high can you score?
+
+LONG DESCRIPTION
+Golden Harvest is a cozy, hand-painted farm catching arcade game that runs straight in your browser - no download, no install, totally free.
+
+ It is harvest morning on the sunny farm, and the sky is raining treats! Slide the farmer left and right and hold up your wicker basket: every golden egg you catch is worth +1 point. Keep an eye out for honey jars (+5) and the rare glowing golden pumpkins (+10) - they fall less often, but they fill your basket with points.
+
+ You have exactly 15 seconds per round, so every catch counts. Treats fall faster and faster as the timer ticks down - the final five seconds turn into a golden frenzy. Missing one is forgiven: there are no penalties, only missed chances. Chain perfect catches to climb from rank D all the way to S and beat your best score. One finger is all you need - move, catch, celebrate!
+
+FEATURES
+- Classic one-finger catching gameplay with authentic arcade feel
+- 15-second score attack rounds - perfect for a quick break
+- Three-tier treats: golden eggs (+1), honey jars (+5), rare golden pumpkins (+10)
+- Speed ramps up in the final seconds for a thrilling finish
+- Rank system from D to S, with new-record celebrations
+- Reward-ad score doubling after every round
+- Fully hand-drawn storybook farm: barn, windmill, sunflowers, pumpkins and drifting clouds
+- Juicy feedback: sparkle bursts, golden popups, screen shake and a cheerful catch pose
+- Original music and sound effects
+- Works on desktop and mobile, landscape canvas auto-fits your screen
+- Share your score to Facebook, X, Reddit, WhatsApp, Telegram, LinkedIn, YouTube, TikTok and Instagram
+
+HOW TO PLAY
+1. Move the farmer with your mouse or finger - the basket catches automatically.
+2. Grab honey jars (+5) and golden pumpkins (+10) whenever they appear.
+3. Score as much as you can before the 15-second timer runs out.
+
+PLAY NOW
+https://pipygames.com

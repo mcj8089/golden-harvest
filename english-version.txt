@@ -1,0 +1,25 @@
+Golden Harvest — Game Info (English)
+====================================
+
+Title:
+Golden Harvest — Egg Catching Arcade
+
+Category:
+Casual (Arcade · Catching Game · Farm Game · 2D Cartoon · Single-player · Browser · Free)
+
+TAGS:
+Casual, Arcade, Catching Game, Farm Game, Score Attack, 2D Cartoon, Single-player, Short Round, Rank System, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Mouse Controls, Touch Controls
+
+Short Description:
+Golden Harvest is a cozy hand-painted farm catching arcade game. Golden eggs rain over the farm — slide the farmer left and right and hold up your wicker basket to catch them. Eggs are +1, honey jars +5, and the rare glowing golden pumpkins +10. You get exactly 15 seconds per round, and the last five seconds turn into a golden frenzy. Chain catches to climb from rank D all the way to S. Free in your browser, one finger is all you need.
+
+How to Play:
+It's harvest morning on a sunny farm, and the sky is raining treats. The farmer stands at the bottom of the screen holding a wicker basket; you slide him left and right with the mouse or your finger, and the basket catches whatever falls into it. No buttons to press — just move, catch, celebrate.
+
+Three tiers of treats fall. Golden eggs are the common catch, worth one point each — they're the bread and butter of every round. Honey jars fall less often and are worth five. The rare glowing golden pumpkins are the real payoff at ten points, and they only drop occasionally, so when one is coming down you reposition hard to get under it rather than chasing eggs.
+
+The whole round lasts exactly 15 seconds. That's short by design — it's a coffee-break score attack, not a campaign. Treats start at a gentle rate and speed up as the timer ticks down; the final five seconds turn into a golden frenzy where everything rains faster and the difference between a D and an S is how calmly you keep your basket under the right object.
+
+There are no penalties. Missing an egg doesn't cost you a life, doesn't break a combo, doesn't subtract from your score — it's just a missed chance. That keeps the pressure on your aim rather than on your nerves, and it's why the game feels good to lose. When the timer runs out, the result screen ranks you from D all the way up to S based on your score, with a little celebration if you've beaten your best.
+
+The art is fully hand-drawn storybook farm: a red barn, a windmill, sunflowers, pumpkins and drifting clouds under a soft sky. Catches come with juicy feedback — sparkle bursts, golden popups, a tiny screen shake and a cheerful catch pose from the farmer. Original music and sound effects tie the whole thing together. On desktop it's pure mouse; on mobile it's one thumb. After every round you can double your coins through a rewarded ad, and share your score to any of the usual platforms. Play one round, lose three. Free, no install.
